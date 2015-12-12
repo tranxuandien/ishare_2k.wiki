@@ -1,3 +1,4 @@
+[Google](http://google.co.jp "Googleで検索する")
 # 対象
 * 誰がITについて勉強します
 * 誰がITについて働きます
